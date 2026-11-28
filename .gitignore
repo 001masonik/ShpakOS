@@ -1,0 +1,5 @@
+# Built playbooks go to GitHub Releases, not into git
+*.apbx
+# Third-party redistributables (DirectX, VC++, .NET) are too large for git (>100 MB);
+# they are inside the released .apbx
+src/Executables/Runtimes/*.exe
