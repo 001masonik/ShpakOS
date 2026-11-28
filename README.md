@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="src/Executables/Branding/logo.png" width="120" alt="ShpakOS logo">
-</p>
-
 <h1 align="center">ShpakOS</h1>
 <p align="center">A clean, private and fast Windows 10 / 11 — an <a href="https://ameliorated.io">AME Wizard</a> playbook.</p>
 
@@ -11,7 +7,7 @@
 
 ### Only the Toolbox (works on any Windows 10 / 11)
 
-1. Download **`ShpakOS-Toolbox-v1.3.zip`** from [Releases](../../releases/latest).
+1. Download **[ShpakOS-Toolbox-v1.3.zip](https://github.com/001masonik/ShpakOS/releases/latest/download/ShpakOS-Toolbox-v1.3.zip)** (or from [Releases](../../releases/latest)).
 2. Unpack it anywhere (keep the `Wallpapers` folder next to the exe).
 3. Run **`ShpakOS Toolbox.exe`** and allow admin rights.
 
@@ -53,9 +49,11 @@ Supported: Windows 10 22H2, Windows 11 23H2 / 24H2 / 25H2 / **26H2**. AME Wizard
 - Export / import all settings to a file
 - **Maintenance** — repair Settings/Start, cleanup, DISM + SFC, restore point
 - Checks this repository for new releases
-- Single `ShpakOS Toolbox.exe` (source: `src/Executables/Toolbox`, UI in `ShpakOS-Toolbox.ps1`, launcher in `src/ShpakOSToolbox.cs`)
+- Single `ShpakOS Toolbox.exe` (source in `ShpakOS-source-v1.3.zip` from Releases: `src/Executables/Toolbox`, UI in `ShpakOS-Toolbox.ps1`, launcher in `src/ShpakOSToolbox.cs`)
 
 ## Build from source
+
+Download `ShpakOS-source-v1.3.zip` from [Releases](../../releases/latest) and unpack it.
 
 ```
 build.cmd          -> rebuilds ShpakOS Toolbox.exe, then ShpakOS_v1.3.apbx   (needs 7-Zip)
